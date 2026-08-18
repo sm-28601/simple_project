@@ -7,7 +7,7 @@ const port=process.env.PORT || 5000
 const app=express()
 
 app.get("/health",(req,res)=>{
-   return res.status(200).json({message:"all is good👍"})
+   return res.status(200).json({message:"Hello i learned how to build ci cd  pipeline👍"})
 })
 app.get("/",(req,res)=>{
    return res.status(200).json({message:"hello sahil maurya👍"})
